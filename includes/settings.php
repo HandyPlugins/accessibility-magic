@@ -473,7 +473,7 @@ function settings_page() {
 										<input name="accessibility_statement"
 											   id="accessibility_statement"
 											   class="sui-form-control"
-											   aria-labelledby="email_subject_label"
+											   aria-labelledby="accessibility_statement_label"
 											   type="text"
 											   value="<?php echo esc_url( $settings['accessibility_statement'] ); ?>"
 										>
