@@ -4,7 +4,7 @@ Tags:              accessibility, a11y, wcag, w3c, ada
 Requires at least: 5.0
 Tested up to:      7.2
 Requires PHP:      7.2
-Stable tag:        1.1.0
+Stable tag:        1.1.1
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Donate link:       https://handyplugins.co/donate/
@@ -93,6 +93,14 @@ Yes. Accessibility Magic stores user preferences in the visitor’s browser so t
 2. Accessibility Widget
 
 == Changelog ==
+
+= 1.1.1 (November 29, 2026) =
+* Fixed Settings link on the plugins screen.
+* Fixed documentation links on the settings page.
+* Added capability check when saving settings.
+* Improved screen reader labels on the settings page.
+* Fixed typos.
+* Tested with WP 7.2
 
 = 1.1.0 (August 15, 2026) =
 * Fixed reset bug.
