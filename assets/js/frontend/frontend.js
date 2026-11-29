@@ -1,6 +1,6 @@
 const { AccessibilityToolkit } = window;
 
-import { Accessibility } from 'accessibility/dist/main.bundle';
+import { Accessibility } from 'accessibility-js/dist/main.bundle';
 import { patchReset } from './reset';
 
 window.addEventListener(

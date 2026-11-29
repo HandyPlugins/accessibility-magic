@@ -33,7 +33,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "accessibility": "^6.1.0",
+    "accessibility-js": "handyplugins/accessibility-js#058ddd1e762d14b304eca3b198fb26108573f861",
     "normalize.css": "^8.0.1"
   },
   "overrides": {
