@@ -302,7 +302,7 @@ msgid "Enter the accessibility statement URL. It opens in the iframe modal."
 msgstr ""
 
 #: includes/settings.php:499
-msgid "Open accessibility statment in iframe."
+msgid "Open accessibility statement in iframe."
 msgstr ""
 
 #: includes/settings.php:510

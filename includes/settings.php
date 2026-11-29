@@ -496,7 +496,7 @@ function settings_page() {
 										>
 										<span class="sui-toggle-slider" aria-hidden="true"></span>
 										<span id="as_iframe_label" class="sui-toggle-label">
-											<?php esc_html_e( 'Open accessibility statment in iframe.', 'accessibility-magic' ); ?>
+											<?php esc_html_e( 'Open accessibility statement in iframe.', 'accessibility-magic' ); ?>
 										</span>
 									</label>
 								</div>
