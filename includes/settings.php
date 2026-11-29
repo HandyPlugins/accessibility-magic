@@ -745,9 +745,9 @@ function settings_page() {
 						<span class="sui-screen-reader-text">GitHub</span>
 					</a></li>
 				<li><a href="<?php echo esc_url( TWITTER_URL ); ?>" target="_blank" aria-label="<?php esc_attr_e( 'HandyPlugins Twitter URL', 'accessibility-magic' ); ?>">
-						<i class="sui-icon-social-twitter" aria-hidden="true"></i></a>
-					<span class="sui-screen-reader-text">Twitter</span>
-				</li>
+						<i class="sui-icon-social-twitter" aria-hidden="true"></i>
+						<span class="sui-screen-reader-text">Twitter</span>
+					</a></li>
 			</ul>
 		</footer>
 
