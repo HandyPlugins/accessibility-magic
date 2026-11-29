@@ -765,6 +765,10 @@ function save_settings() {
 		return;
 	}
 
+	if ( ! current_user_can( apply_filters( 'accessibility_toolkit_admin_menu_cap', 'manage_options' ) ) ) {
+		return;
+	}
+
 	$nonce = filter_input( INPUT_POST, 'accessibility_magic_settings', FILTER_SANITIZE_SPECIAL_CHARS );
 	if ( wp_verify_nonce( $nonce, 'accessibility_magic_settings' ) ) {
 		$settings                            = [];
