@@ -78,7 +78,7 @@ function plugin_action_links( $links ) {
  * @see https://wpmudev.github.io/shared-ui/installation/
  */
 function add_sui_admin_body_class( $classes ) {
-	$classes .= ' sui-2-12-25 ';
+	$classes .= ' sui-2-12-27 ';
 
 	return $classes;
 }
