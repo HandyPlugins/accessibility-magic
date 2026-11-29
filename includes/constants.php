@@ -44,7 +44,7 @@ const DEFAULT_SETTINGS
 ];
 
 // urls
-const DOCS_URL    = 'hhttps://handyplugins.co/docs-category/wp-accessibility-toolkit/';
+const DOCS_URL    = 'https://handyplugins.co/docs-category/wp-accessibility-toolkit/';
 const BLOG_URL    = 'https://handyplugins.co/blog/';
 const FAQ_URL     = 'https://handyplugins.co/wp-accessibility-toolkit/#faq';
 const SUPPORT_URL = 'https://handyplugins.co/contact/';
