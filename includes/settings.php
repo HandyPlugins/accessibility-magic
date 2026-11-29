@@ -55,8 +55,8 @@ function setup() {
  */
 function plugin_action_links( $links ) {
 	$settings_url = ACCESSIBILITY_MAGIC_IS_NETWORK
-		? network_admin_url( 'settings.php?page=accessibility-toolkit' )
-		: admin_url( 'options-general.php?page=accessibility-toolkit' );
+		? network_admin_url( 'settings.php?page=accessibility-magic' )
+		: admin_url( 'options-general.php?page=accessibility-magic' );
 
 	$settings_link = sprintf(
 		'<a href="%s">%s</a>',
