@@ -2,7 +2,7 @@
 /**
  *  Constants
  *
- * @package MagicLogin
+ * @package AccessibilityMagic
  */
 
 namespace AccessibilityMagic\Constants;
