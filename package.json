@@ -36,6 +36,9 @@
     "accessibility": "^6.1.0",
     "normalize.css": "^8.0.1"
   },
+  "overrides": {
+    "webpackbar": "^7.0.0"
+  },
   "10up-toolkit": {
     "entry": {
       "admin": "./assets/js/admin/admin.js",
