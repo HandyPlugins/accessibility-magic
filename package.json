@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@wordpress/element": "^10.2.0",
-    "@wordpress/scripts": "^37.0.0",
+    "@wordpress/scripts": "^38.0.1",
     "@wordpress/server-side-render": "^7.0",
     "@wpmudev/shared-ui": "2.12.27",
     "10up-toolkit": "^6.5"
